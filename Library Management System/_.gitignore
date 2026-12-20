@@ -1,0 +1,6 @@
+*.exe
+*.o
+library
+tests
+books.txt
+test_books.txt
